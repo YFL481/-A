@@ -6,16 +6,31 @@
 //
 
 import SwiftUI
+import AVFoundation
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            FirstTab()
+                .tabItem {
+                    Label("歷史問答", systemImage: "questionmark.folder.fill")
+                }
+
+            SecondTab()
+                .tabItem {
+                    Label("皇帝情境扮演", systemImage: "sharedwithyou")
+                }
+            
+            ThirdTab()
+                .tabItem {
+                    Label("皇帝畫像猜猜看", systemImage: "person.crop.square.on.square.angled.fill")
+                }
+            
+            FourthTab()
+                .tabItem {
+                    Label("著名皇帝介紹", systemImage: "crown.fill")
+                }
         }
-        .padding()
     }
 }
 

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		91C863852EEBA32F00F042AB /* AudioVisualService in Frameworks */ = {isa = PBXBuildFile; productRef = 91C863842EEBA32F00F042AB /* AudioVisualService */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		91EEBBFD2ED92DEF007D9B5E /* 期末APP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "期末APP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				91C863852EEBA32F00F042AB /* AudioVisualService in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = "期末APP";
 			packageProductDependencies = (
+				91C863842EEBA32F00F042AB /* AudioVisualService */,
 			);
 			productName = "期末APP";
 			productReference = 91EEBBFD2ED92DEF007D9B5E /* 期末APP.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 91EEBBF42ED92DEF007D9B5E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				91C863832EEBA32F00F042AB /* XCRemoteSwiftPackageReference "AudioVisualService" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 91EEBBFE2ED92DEF007D9B5E /* Products */;
 			projectDirPath = "";
@@ -253,6 +262,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "史料未及";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +294,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "史料未及";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +339,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		91C863832EEBA32F00F042AB /* XCRemoteSwiftPackageReference "AudioVisualService" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/iankoex/AudioVisualService.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		91C863842EEBA32F00F042AB /* AudioVisualService */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 91C863832EEBA32F00F042AB /* XCRemoteSwiftPackageReference "AudioVisualService" */;
+			productName = AudioVisualService;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 91EEBBF52ED92DEF007D9B5E /* Project object */;
 }

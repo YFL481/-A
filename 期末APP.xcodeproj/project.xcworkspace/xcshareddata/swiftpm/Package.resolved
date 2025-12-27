@@ -1,0 +1,15 @@
+{
+  "originHash" : "9a816a2f11dd30b7c92d7fd75a6ab15d8cf8537a8cb5308d0fa0cac54b25084f",
+  "pins" : [
+    {
+      "identity" : "audiovisualservice",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/iankoex/AudioVisualService.git",
+      "state" : {
+        "revision" : "3a3d2755a22ae8dbc1ae887d746f2325efdde3cd",
+        "version" : "0.0.1"
+      }
+    }
+  ],
+  "version" : 3
+}
